@@ -2,7 +2,7 @@
 
 Web developer dari Medan. Lulusan S1 Administrasi Bisnis Universitas Dharmawangsa yang belajar full-stack web di Coding Camp powered by DBS Foundation, lalu balik lagi ke sana jadi fasilitator. Sekarang lagi magang di BRI RO Medan.
 
-- **Pengingat Monev**: alarm biar peserta magang nggak lupa isi laporan Monev harian. [pengingatmonev.zaky.workers.dev](https://pengingatmonev.zaky.workers.dev)
+- **Pengingat Monev**: alarm biar peserta magang nggak lupa isi laporan Monev harian. [pengingatmonev.zakyrasya.my.id](https://pengingatmonev.zakyrasya.my.id)
 - **Portofolio**: [zakyrasya.my.id](https://zakyrasya.my.id), plus beberapa [contoh web latihan](https://zakyrasya.my.id/contoh/)
 
 ### Stack
